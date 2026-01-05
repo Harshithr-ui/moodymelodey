@@ -1,0 +1,7 @@
+{
+  "name": "MoodMelody AI",
+  "description": "A real-time emotion detection system that curates music playlists based on your facial expressions using Gemini Vision AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
